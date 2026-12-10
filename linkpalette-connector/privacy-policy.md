@@ -21,7 +21,7 @@ When the LinkPalette app is installed and running, the Extension passes it:
 | Titles and URLs of the tabs in your last-used window | Only when you open the launcher's add menu or search | Shows them; does not store them |
 | Website icons | When the launcher asks for the icon of a page | Saves them under a name that does not reveal the page |
 
-The Extension also carries out the requests the launcher makes: opening links in the browser, and the bookmark changes you make from the launcher (create, rename, move, delete).
+The Extension also carries out the requests the launcher makes: opening links in the browser, and the bookmark changes you make from the launcher (create, rename, move, delete), and deleting the history entries you choose to delete on the launcher's history screen (they are removed from both the browser and the launcher).
 
 If LinkPalette is not installed, the Extension checks again once a minute and sends nothing. To stop the connection, remove the launcher, turn off its browser connection in the launcher's tray menu, or remove the Extension. Deleting the launcher's data folder deletes its copies.
 
@@ -37,7 +37,7 @@ If LinkPalette is not installed, the Extension checks again once a minute and se
 | Permission | Reason |
 |------------|--------|
 | `bookmarks` | Pass your bookmarks to LinkPalette and carry out the bookmark changes you make there |
-| `history` | Pass your browsing history to LinkPalette so you can search it from the launcher |
+| `history` | Pass your browsing history to LinkPalette so you can search it from the launcher, and delete the entries you choose to delete there |
 | `tabs` | Pass the titles and URLs of open tabs to the launcher's add menu and search, and open links in a new tab |
 | `favicon` | Get website icons for the launcher from the browser's own icon store |
 | `storage` | Keep the profile ID and connection status above |
